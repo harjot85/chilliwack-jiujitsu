@@ -1,0 +1,23 @@
+---
+import Layout from "../layouts/Layout.astro";
+import PageHero from "../components/PageHero.astro";
+import GalleryGrid from "../components/Gallery.astro";
+import ClosingBand from "../components/ClosingBand.astro";
+---
+
+<Layout
+  title="Gallery — Chilliwack Jiu Jitsu, Chilliwack BC"
+  description="This is how we roll. A photo gallery of training, sparring and community at Chilliwack Jiu Jitsu — Brazilian Jiu-Jitsu and Muay Thai in Chilliwack, BC."
+>
+  <PageHero
+    title="This is how we roll"
+    lede="A look at training, sparring and the community on our mats in Chilliwack."
+  />
+
+  <GalleryGrid />
+
+  <ClosingBand
+    heading="Want to be in the next one?"
+    text="Your first week is free — come train with us and see what it's all about."
+  />
+</Layout>

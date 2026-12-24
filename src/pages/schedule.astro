@@ -1,0 +1,58 @@
+---
+import Layout from "../layouts/Layout.astro";
+import PageHero from "../components/PageHero.astro";
+import ClosingBand from "../components/ClosingBand.astro";
+import { ZEN_PLANNER } from "../lib/links";
+---
+
+<Layout
+  title="Class Schedule — Chilliwack Jiu Jitsu, Chilliwack BC"
+  description="See the live class schedule for Chilliwack Jiu Jitsu. Jiu-Jitsu and Muay Thai classes run Monday to Friday — view current times on our Zen Planner calendar."
+  canonicalURL="https://chilliwackjiujitsu.ca/schedule"
+>
+  <PageHero title="Class schedule">
+    Classes run Monday to Friday. Times are managed live in our Zen Planner
+    portal, so the calendar below is always current.
+  </PageHero>
+
+  <section class="section schedule-cta" aria-labelledby="schedule-cta-title">
+    <div class="wrap">
+      <span class="stripe" aria-hidden="true"></span>
+      <h2 id="schedule-cta-title">See the live schedule</h2>
+      <p class="schedule-lede">
+        Our up-to-date class times for Brazilian Jiu-Jitsu, Kids BJJ and Muay
+        Thai live on our Zen Planner calendar. Check it for today&rsquo;s
+        classes and any changes.
+      </p>
+      <div class="btn-row">
+        <a
+          class="btn btn-primary"
+          href={ZEN_PLANNER.calendar}
+          target="_blank"
+          rel="noopener"
+        >
+          View live schedule →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <ClosingBand
+    heading="New here? Start with a free trial"
+    text="Your first week is free — come try a class, then build your week around the schedule that fits."
+  />
+</Layout>
+
+<style>
+  .schedule-cta {
+    background: var(--color-bg);
+  }
+
+  .schedule-lede {
+    max-width: 60ch;
+    margin: 0 0 28px;
+    font-size: 1.1rem;
+    color: var(--color-text-muted);
+    line-height: 1.7;
+  }
+</style>

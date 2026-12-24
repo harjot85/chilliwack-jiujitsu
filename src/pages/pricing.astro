@@ -1,0 +1,120 @@
+---
+import Layout from "../layouts/Layout.astro";
+import ClosingBand from "../components/ClosingBand.astro";
+import { ZEN_PLANNER, CONTACT } from "../lib/links";
+---
+
+<Layout
+  title="Memberships & Free Trial — Chilliwack Jiu Jitsu, Chilliwack BC"
+  description="Start at Chilliwack Jiu Jitsu with a free week of training. Then talk to a coach about the membership that fits your goals. Book your free trial or contact us today."
+>
+  <!-- Hero -->
+  <section class="pricing-hero section">
+    <div class="wrap">
+      <span class="stripe" aria-hidden="true"></span>
+      <h1>Start with a free trial</h1>
+      <p class="pricing-lede">
+        The best way to know if we&rsquo;re the right gym for you is to train
+        with us. New students get a free week of unlimited classes — no credit
+        card, no commitment.
+      </p>
+      <div class="btn-row">
+        <a
+          href={ZEN_PLANNER.trial}
+          class="btn btn-primary"
+          target="_blank"
+          rel="noopener">Book your free trial</a
+        >
+      </div>
+    </div>
+  </section>
+
+  <!-- Memberships -->
+  <section class="section on-paper" aria-labelledby="pricing-memberships">
+    <div class="wrap">
+      <div class="pricing-head">
+        <span class="stripe" aria-hidden="true"></span>
+        <h2 id="pricing-memberships">Memberships</h2>
+        <p>
+          After your trial, we&rsquo;ll help you pick the membership that fits
+          how often you want to train — for yourself, your kids, or the whole
+          family. We keep it simple and talk you through the options in person,
+          so reach out and we&rsquo;ll find the right fit.
+        </p>
+      </div>
+      <div class="btn-row">
+        <a
+          href={ZEN_PLANNER.trial}
+          class="btn btn-primary"
+          target="_blank"
+          rel="noopener">Book a free trial</a
+        >
+        <a href={CONTACT.emailHref} class="btn btn-ghost">Contact us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section pricing-center" aria-labelledby="pricing-contact">
+    <div class="wrap">
+      <h2 id="pricing-contact">Questions about joining?</h2>
+      <p class="pricing-center__body">
+        Call or text {CONTACT.phoneDisplay}, email {CONTACT.email}, or drop by
+        {CONTACT.addressLine1}, {CONTACT.addressLine2}.
+      </p>
+      <div class="btn-row pricing-center__actions">
+        <a href={CONTACT.phoneHref} class="btn btn-primary"
+          >Call {CONTACT.phoneDisplay}</a
+        >
+        <a href={CONTACT.emailHref} class="btn btn-ghost">Email us</a>
+      </div>
+    </div>
+  </section>
+
+  <ClosingBand
+    heading="Come train. Bring your family."
+    text="Everyone is welcome on the mats, and your first week is free."
+  />
+</Layout>
+
+<style>
+  .pricing-hero {
+    padding-block: clamp(56px, 10vw, 88px) 32px;
+  }
+
+  .pricing-lede {
+    font-size: 1.15rem;
+    color: var(--color-text-muted);
+    max-width: 56ch;
+    margin: 0 0 28px;
+  }
+
+  .pricing-head {
+    max-width: 62ch;
+    margin-bottom: 28px;
+  }
+
+  .pricing-head h2 {
+    margin-bottom: 0;
+  }
+
+  .pricing-head p {
+    color: var(--color-text-muted-on-paper);
+    margin: 12px 0 0;
+    line-height: 1.7;
+  }
+
+  .pricing-center {
+    text-align: center;
+  }
+
+  .pricing-center__body {
+    max-width: 56ch;
+    margin: 0 auto 20px;
+    color: var(--color-text-muted);
+  }
+
+  .pricing-center__actions {
+    justify-content: center;
+  }
+</style>

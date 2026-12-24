@@ -1,0 +1,86 @@
+---
+import Layout from "../layouts/Layout.astro";
+import PageHero from "../components/PageHero.astro";
+import ClosingBand from "../components/ClosingBand.astro";
+import CoachList from "../components/CoachList.astro";
+import { coachRoster } from "../lib/coaches";
+---
+
+<Layout
+  title="About Chilliwack Jiu Jitsu — Our Gym & Coaches in Chilliwack, BC"
+  description="Meet the team at Chilliwack Jiu Jitsu, a GFTeam affiliate in Chilliwack, BC. A welcoming community for Brazilian Jiu-Jitsu and Muay Thai, from first-timers to competitors."
+>
+  <PageHero
+    title="About Chilliwack Jiu Jitsu"
+    lede="More than a gym — a community where passion and dedication meet. We're here to help you grow, whether it's your first class or your thousandth."
+  />
+
+  <section class="section" aria-labelledby="about-story-title">
+    <div class="wrap">
+      <header class="about-header">
+        <span class="stripe steel" aria-hidden="true"></span>
+        <h2 id="about-story-title">Our story</h2>
+        <p class="about-intro">
+          Chilliwack Jiu Jitsu is more than a gym; it&rsquo;s a community where
+          passion and dedication intersect. As a GFTeam affiliate, we bring
+          high-quality Brazilian Jiu-Jitsu and Muay Thai to Chilliwack, BC, for
+          all ages and experience levels.
+        </p>
+        <p class="about-intro">
+          Our experienced instructors bring over a decade of training and black
+          belts to the mats. Join us to experience top-notch coaching in a
+          supportive, motivating environment — complete beginners welcome.
+        </p>
+      </header>
+    </div>
+  </section>
+
+  <section
+    class="about-coaches section on-soft"
+    id="coaches"
+    aria-labelledby="about-coaches-title"
+  >
+    <div class="wrap">
+      <header class="about-coaches-head">
+        <span class="stripe" aria-hidden="true"></span>
+        <h2 id="about-coaches-title">Meet the team</h2>
+        <p>The coaches who&rsquo;ll actually be teaching your class.</p>
+      </header>
+
+      <CoachList coaches={coachRoster} />
+    </div>
+  </section>
+
+  <ClosingBand
+    heading="Come meet us in person"
+    text="Your first week is free — the best way to know if a gym is right for you is to train in it."
+  />
+</Layout>
+
+<style>
+  .about-header {
+    max-width: 62ch;
+  }
+
+  .about-header h2 {
+    margin-bottom: 0;
+  }
+
+  .about-intro {
+    font-family: var(--font-body);
+    font-size: 17px;
+    color: var(--color-text-muted);
+    line-height: 1.7;
+    margin: 16px 0 0;
+  }
+
+  .about-coaches-head {
+    max-width: 62ch;
+    margin-bottom: 40px;
+  }
+
+  .about-coaches-head p {
+    color: var(--color-text-muted);
+    margin: 0;
+  }
+</style>

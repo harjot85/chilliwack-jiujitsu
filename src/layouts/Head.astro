@@ -1,0 +1,82 @@
+---
+// Oswald 500/600/700 + Work Sans 400/500/600 are imported once, in global.css.
+import "../styles/design-tokens.css";
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  description: string;
+  canonicalURL: string;
+  ogImage?: string;
+  /** Adds <meta name="robots" content="noindex"> (e.g. draft legal pages). */
+  noindex?: boolean;
+}
+
+const {
+  title,
+  description,
+  canonicalURL,
+  ogImage,
+  noindex = false,
+} = Astro.props;
+
+const ogImageAbsolute = ogImage ? new URL(ogImage, Astro.site).href : undefined;
+
+const localBusinessSchema = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  name: "Chilliwack Jiu Jitsu",
+  alternateName: "GFTeam Chilliwack Jiu Jitsu",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "45844 Yale Rd, Unit #1",
+    addressLocality: "Chilliwack",
+    addressRegion: "BC",
+    addressCountry: "CA",
+  },
+  telephone: "+16043545301",
+  email: "info@chilliwackjiujitsu.ca",
+  url: "https://chilliwackjiujitsu.ca",
+  sameAs: [
+    "https://www.instagram.com/chilliwackbjj/",
+    "https://www.facebook.com/people/GFTeam-Chilliwack-Jiu-Jitsu/61572736734596/",
+  ],
+};
+---
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="generator" content={Astro.generator} />
+
+<title>{title}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={canonicalURL} />
+{noindex && <meta name="robots" content="noindex" />}
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content={canonicalURL} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+{ogImageAbsolute && <meta property="og:image" content={ogImageAbsolute} />}
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+{ogImageAbsolute && <meta name="twitter:image" content={ogImageAbsolute} />}
+
+<!-- Favicons -->
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+<!-- LocalBusiness JSON-LD -->
+<script
+  type="application/ld+json"
+  is:inline
+  set:html={JSON.stringify(localBusinessSchema)}
+/>
+
+<!-- Slot for per-page JSON-LD (e.g. FAQPage, Event, BreadcrumbList) -->
+<slot name="jsonld" />

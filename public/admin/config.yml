@@ -1,0 +1,51 @@
+# TODO: Create a GitHub OAuth App and configure it in Decap — see https://decapcms.org/docs/github-backend/
+backend:
+  name: github
+  repo: harjot85/chilliwack-jiujitsu
+  branch: main
+
+media_folder: public/images
+public_folder: /images
+
+collections:
+  - name: schedule
+    label: Class Schedule
+    files:
+      - name: schedule
+        label: Schedule
+        file: src/content/schedule.json
+        fields:
+          - label: Days
+            name: days
+            widget: list
+            fields:
+              - { label: Day, name: day, widget: string, hint: "e.g. Monday" }
+              - { label: Short Day, name: shortDay, widget: string, hint: "e.g. Mon" }
+              - label: Classes
+                name: classes
+                widget: list
+                fields:
+                  - { label: Time, name: time, widget: string, hint: "e.g. 6:30 PM" }
+                  - { label: Class Name, name: name, widget: string }
+                  - label: Category
+                    name: category
+                    widget: select
+                    options:
+                      - { label: Adults, value: adults }
+                      - { label: Kids, value: kids }
+                  - { label: Duration (optional), name: duration, widget: string, required: false, hint: "e.g. 4:00–5:15pm" }
+
+  - name: testimonials
+    label: Testimonials
+    files:
+      - name: testimonials
+        label: Member Reviews
+        file: src/content/testimonials.json
+        fields:
+          - label: Testimonials
+            name: testimonials
+            widget: list
+            fields:
+              - { label: Quote, name: quote, widget: text }
+              - { label: Name, name: name, widget: string, hint: "e.g. Jane Doe" }
+              - { label: Initials (optional), name: initials, widget: string, required: false, hint: "Leave blank to auto-fill from the name" }

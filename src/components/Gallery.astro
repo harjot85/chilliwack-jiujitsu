@@ -1,0 +1,113 @@
+---
+// Responsive photo grid for /gallery. Images are CJJ's own gym photos; most
+// are portrait phone shots, so the grid uses fixed-aspect cells with
+// object-fit: cover and the real intrinsic size on each <img> for stable CLS.
+type Shot = { file: string; w: number; h: number };
+
+const shots: Shot[] = [
+  { file: "gallery-01.jpg", w: 1080, h: 1920 },
+  { file: "gallery-02.jpg", w: 1080, h: 1920 },
+  { file: "gallery-03.jpg", w: 1080, h: 1920 },
+  { file: "gallery-04.jpg", w: 1080, h: 1920 },
+  { file: "gallery-05.png", w: 4284, h: 5712 },
+  { file: "gallery-06.png", w: 5712, h: 4284 },
+  { file: "gallery-07.png", w: 4284, h: 5712 },
+  { file: "gallery-08.jpg", w: 1080, h: 1920 },
+  { file: "gallery-09.png", w: 4284, h: 5712 },
+  { file: "gallery-10.png", w: 4284, h: 5712 },
+  { file: "gallery-11.png", w: 4284, h: 5712 },
+  { file: "gallery-12.jpg", w: 720, h: 1280 },
+  { file: "gallery-13.png", w: 3024, h: 4032 },
+  { file: "gallery-14.png", w: 3024, h: 4032 },
+  { file: "gallery-15.png", w: 4284, h: 5712 },
+  { file: "gallery-16.jpg", w: 720, h: 1280 },
+  { file: "gallery-17.png", w: 3024, h: 4032 },
+  { file: "gallery-18.png", w: 3024, h: 4032 },
+  { file: "gallery-19.jpeg", w: 3072, h: 4096 },
+  { file: "gallery-20.jpeg", w: 4096, h: 3072 },
+  { file: "gallery-21.jpeg", w: 4096, h: 3072 },
+  { file: "gallery-22.jpg", w: 1080, h: 1920 },
+  { file: "gallery-23.jpg", w: 1080, h: 1920 },
+  { file: "gallery-24.jpg", w: 1080, h: 1920 },
+  { file: "gallery-25.jpg", w: 1080, h: 1920 },
+];
+---
+
+<section class="gallery-section section">
+  <div class="wrap">
+    <ul class="gallery-grid" role="list">
+      {
+        shots.map((shot, i) => (
+          <li class="gallery-item">
+            <img
+              src={`/images/${shot.file}`}
+              alt={`Training and community at Chilliwack Jiu Jitsu (${i + 1})`}
+              width={shot.w}
+              height={shot.h}
+              loading="lazy"
+              decoding="async"
+            />
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>
+
+<style>
+  .gallery-section {
+    background: var(--color-bg);
+  }
+
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  @media (min-width: 640px) {
+    .gallery-grid {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+  }
+
+  @media (min-width: 960px) {
+    .gallery-grid {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+
+  .gallery-item {
+    margin: 0;
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+    background: var(--color-surface);
+  }
+
+  .gallery-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.3s ease;
+  }
+
+  .gallery-item img:hover {
+    transform: scale(1.04);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .gallery-item img {
+      transition: none;
+    }
+    .gallery-item img:hover {
+      transform: none;
+    }
+  }
+</style>

@@ -1,0 +1,161 @@
+---
+import { ZEN_PLANNER, CONTACT } from "../lib/links";
+---
+
+<section class="trial-section section on-paper" id="trial">
+  <span class="trial-decor" aria-hidden="true">FREE</span>
+
+  <div class="trial-inner wrap">
+    <div class="trial-header">
+      <span class="stripe" aria-hidden="true"></span>
+      <h2 class="trial-title">Book your free trial</h2>
+      <p class="trial-subtext">
+        A free week, on us. Show up, train hard, and see if it fits — no credit
+        card and no pressure. Booking runs through our Zen Planner portal.
+      </p>
+      <p class="trial-visit">
+        {CONTACT.addressLine1}, {CONTACT.addressLine2} ·
+        <a href={CONTACT.phoneHref}>{CONTACT.phoneDisplay}</a>
+      </p>
+    </div>
+
+    <div class="trial-body">
+      <a
+        class="trial-cta"
+        href={ZEN_PLANNER.trial}
+        target="_blank"
+        rel="noopener"
+      >
+        Claim your free week →
+      </a>
+      <p class="trial-contact">
+        Prefer to ask first? Email
+        <a href={CONTACT.emailHref}>{CONTACT.email}</a> or call
+        <a href={CONTACT.phoneHref}>{CONTACT.phoneDisplay}</a>.
+      </p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .trial-section {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .trial-decor {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 120px;
+    color: var(--color-accent-deep);
+    opacity: 0.08;
+    pointer-events: none;
+    z-index: 0;
+    line-height: 1;
+    user-select: none;
+  }
+
+  /* Two columns like the rest of the site: pitch on the left, CTA on the
+     right. Stacks under 800px. */
+  .trial-inner {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: center;
+  }
+
+  @media (max-width: 800px) {
+    .trial-inner {
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+  }
+
+  .trial-header {
+    max-width: 480px;
+  }
+
+  .trial-visit {
+    font-family: var(--font-body);
+    font-size: 15px;
+    color: var(--color-text-muted-on-paper);
+    margin: 20px 0 0;
+    line-height: 1.5;
+  }
+
+  .trial-visit a {
+    color: var(--color-text-on-paper);
+    text-decoration: underline;
+    text-decoration-color: var(--color-accent-deep);
+    text-underline-offset: 0.2em;
+    transition: color 0.15s;
+  }
+
+  .trial-visit a:hover {
+    color: var(--color-accent-deep);
+  }
+
+  .trial-title {
+    color: var(--color-text-on-paper);
+    margin: 0 0 12px;
+  }
+
+  .trial-subtext {
+    font-family: var(--font-body);
+    font-size: 16px;
+    color: var(--color-text-muted-on-paper);
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  .trial-body {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .trial-cta {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    background: var(--color-accent);
+    color: var(--color-bg);
+    font-family: var(--font-body);
+    font-size: 18px;
+    font-weight: 600;
+    padding: 20px;
+    border-radius: 0;
+    text-align: center;
+    text-decoration: none;
+    line-height: 1.2;
+    transition: opacity 0.15s;
+  }
+
+  .trial-cta:hover {
+    opacity: 0.9;
+  }
+
+  .trial-contact {
+    font-family: var(--font-body);
+    font-size: 15px;
+    color: var(--color-text-muted-on-paper);
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  .trial-contact a {
+    color: var(--color-text-on-paper);
+    text-decoration: underline;
+    text-decoration-color: var(--color-accent-deep);
+    text-underline-offset: 0.2em;
+  }
+
+  .trial-contact a:hover {
+    color: var(--color-accent-deep);
+  }
+</style>
