@@ -1,9 +1,13 @@
 // Single source of truth for Chilliwack Jiu Jitsu's programs: the homepage
 // cards (short copy), the /programs cards (longer copy), the header/footer
-// program links and the /programs/<slug> pages. CJJ runs two live disciplines
+// program links and the /programs/<slug> pages. CJJ runs three live disciplines
 // plus a "coming soon" private-training offering.
 
-export type ProgramSlug = "bjj" | "muay-thai-kickboxing" | "private-training";
+export type ProgramSlug =
+  | "bjj"
+  | "muay-thai-kickboxing"
+  | "boxing"
+  | "private-training";
 
 export interface ProgramDef {
   slug: ProgramSlug;
@@ -39,6 +43,15 @@ const programDefs: ProgramDef[] = [
     description:
       "Muay Thai and kickboxing for adults 16+. The art of eight limbs — fists, elbows, knees and shins — taught at all levels and the perfect striking complement to your grappling.",
     cta: "Explore Muay Thai",
+  },
+  {
+    slug: "boxing",
+    name: "Boxing",
+    short:
+      "Footwork, clean technique and sharp hands — the sweet science, built on fundamentals.",
+    description:
+      "Footwork, head movement and clean punching, built on fundamentals rather than flash. Train for fitness, for confidence, or to sharpen your hands for Muay Thai.",
+    cta: "Explore Boxing",
   },
   {
     slug: "private-training",

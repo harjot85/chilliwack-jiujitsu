@@ -41,13 +41,14 @@ export interface ProgramPage {
 
 export const programPages: Partial<Record<ProgramSlug, ProgramPage>> = {
   bjj: {
-    title: "Brazilian Jiu-Jitsu Classes in Chilliwack, BC — Chilliwack Jiu Jitsu",
+    title:
+      "Brazilian Jiu-Jitsu Classes in Chilliwack, BC — Chilliwack Jiu Jitsu",
     description:
-      "Gi and no-gi Brazilian Jiu-Jitsu in Chilliwack, BC. Beginner and advanced adult classes plus Kids BJJ for ages 5–14. Technique over strength. Book a free trial.",
+      "Gi and no-gi Brazilian Jiu-Jitsu in Chilliwack, BC. Beginner and advanced adult classes plus Kids BJJ for ages 5–14. Technique over strength. Book a free class.",
     h1: "Brazilian Jiu-Jitsu in Chilliwack, BC",
     heroStripe: "steel",
     lede: "Where technique beats strength. Gi and no-gi grappling that lets a smaller, smarter person control a larger one — for adults at every level, plus kids.",
-    ctaLabel: "Book your free trial",
+    ctaLabel: "Book your free class",
     sections: [
       {
         type: "explainer",
@@ -128,7 +129,7 @@ export const programPages: Partial<Record<ProgramSlug, ProgramPage>> = {
         bg: "ink",
         stripe: "gold",
         intro:
-          "For your free trial you only need comfortable gym clothes — we will sort the rest out once you know you are sticking with it.",
+          "For your free class you only need comfortable gym clothes — we will sort the rest out once you know you are sticking with it.",
         cards: [
           {
             title: "Gi classes",
@@ -156,13 +157,13 @@ export const programPages: Partial<Record<ProgramSlug, ProgramPage>> = {
           },
           {
             q: "Do I need to buy a gi before I start?",
-            a: "No. Come in comfortable gym clothes for your trial. A gi is only required after your first month of gi classes, and a one-year membership includes a free gi set.",
+            a: "No. Come in comfortable gym clothes for your free class. A gi is only required after your first month of gi classes, and a one-year membership includes a free gi set.",
           },
         ],
       },
     ],
     closing: {
-      heading: "Try jiu-jitsu with a free trial",
+      heading: "Try jiu-jitsu with a free class",
       text: "No gear, no experience required — just show up and roll.",
     },
   },
@@ -171,11 +172,11 @@ export const programPages: Partial<Record<ProgramSlug, ProgramPage>> = {
     title:
       "Muay Thai & Kickboxing Classes in Chilliwack, BC — Chilliwack Jiu Jitsu",
     description:
-      "Muay Thai and kickboxing in Chilliwack, BC for adults 16+. The art of eight limbs — fists, elbows, knees and shins — for all levels. Gloves lent for your free trial.",
+      "Muay Thai and kickboxing in Chilliwack, BC for adults 16+. The art of eight limbs — fists, elbows, knees and shins — for all levels. Gloves lent for your free class.",
     h1: "Muay Thai & kickboxing in Chilliwack, BC",
     heroStripe: "gold",
     lede: "Master the art of eight limbs. Striking for adults 16 and up, at every level — the perfect complement to your grappling, or a complete workout on its own.",
-    ctaLabel: "Book your free trial",
+    ctaLabel: "Book your free class",
     sections: [
       {
         type: "explainer",
@@ -211,7 +212,7 @@ export const programPages: Partial<Record<ProgramSlug, ProgramPage>> = {
       },
       {
         type: "explainer",
-        heading: "Coming for a trial?",
+        heading: "Coming for your free class?",
         bg: "soft",
         stripe: "steel",
         intro:
@@ -245,7 +246,7 @@ export const programPages: Partial<Record<ProgramSlug, ProgramPage>> = {
           },
           {
             q: "Do I need gloves for my first class?",
-            a: "No. We lend gloves for your free trial — just bring workout clothes and water. We will point you toward your own gloves and wraps once you decide to continue.",
+            a: "No. We lend gloves for your free class — just bring workout clothes and water. We will point you toward your own gloves and wraps once you decide to continue.",
           },
           {
             q: "Is there an age requirement?",
@@ -255,8 +256,80 @@ export const programPages: Partial<Record<ProgramSlug, ProgramPage>> = {
       },
     ],
     closing: {
-      heading: "Try Muay Thai with a free trial",
+      heading: "Try Muay Thai with a free class",
       text: "Gloves provided, all levels welcome — just bring water.",
+    },
+  },
+
+  boxing: {
+    title: "Boxing Classes in Chilliwack, BC — Chilliwack Jiu Jitsu",
+    description:
+      "Boxing classes in Chilliwack, BC at Chilliwack Jiu Jitsu. Footwork, head movement and clean punching, built on fundamentals. New students get one free class.",
+    h1: "Boxing in Chilliwack, BC",
+    heroStripe: "steel",
+    lede: "Fundamentals over flash. Learn to move, to defend, and to punch with clean technique — for fitness, for confidence, or for the ring.",
+    ctaLabel: "Book your free class",
+    sections: [
+      {
+        type: "explainer",
+        heading: "What is boxing?",
+        bg: "ink",
+        stripe: "gold",
+        intro:
+          "Boxing is stand-up striking with the hands only. That narrow focus is what makes it so deep: footwork, distance, timing and defence matter as much as the punches themselves.",
+      },
+      {
+        type: "explainer",
+        heading: "Why train boxing?",
+        bg: "paper",
+        stripe: "gold",
+        cards: [
+          {
+            title: "Footwork",
+            text: "Stay mobile, work angles, and be in the right place to land or leave.",
+          },
+          {
+            title: "Clean technique",
+            text: "Stance, guard and the core punches, done properly before they are done fast.",
+          },
+          {
+            title: "Conditioning",
+            text: "Round after round of work that builds your cardio and your composure.",
+          },
+          {
+            title: "Better hands",
+            text: "Sharper punches and defence carry straight over to Muay Thai and kickboxing.",
+          },
+        ],
+      },
+      {
+        type: "faq",
+        heading: "Boxing questions",
+        bg: "soft",
+        stripe: "steel",
+        items: [
+          {
+            q: "Can I start with no experience?",
+            a: "Yes. Complete beginners are welcome — your coach will start you with the fundamentals.",
+          },
+          {
+            q: "What should I bring to my first class?",
+            a: "Comfortable gym clothes and a bottle of water. Call or text +1 (604) 354-5301 if you have any questions about gloves or wraps.",
+          },
+          {
+            q: "Who teaches boxing?",
+            a: 'Joseph "JJ" Warren Jr., an amateur boxer with over eight years in the sport.',
+          },
+          {
+            q: "When are boxing classes?",
+            a: "Current class times are on our Zen Planner calendar, linked from the schedule page.",
+          },
+        ],
+      },
+    ],
+    closing: {
+      heading: "Try boxing with a free class",
+      text: "No experience needed — just show up.",
     },
   },
 };

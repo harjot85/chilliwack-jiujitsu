@@ -113,8 +113,21 @@ const mitch: CoachProfileData = {
   photoHeight: 1286,
 };
 
+const jj: CoachProfileData = {
+  slug: "joseph-warren-jr",
+  displayName: 'Joseph "JJ" Warren Jr.',
+  role: "Boxing Coach",
+  bio: "Joseph is an amateur boxer with over eight years in the sport and a game built on fundamentals rather than flash. He holds a 1–1 record, has several exhibition bouts to his name, and has competed for the Bronze Gloves championship. In the ring he relies on footwork, clean technique and high-volume output — staying mobile, working angles, and breaking opponents down with pace and precision. He trains under boxing coach Stephen Sanderson at Zen Martial Arts in Chilliwack.",
+  credentials: [],
+  record: [],
+  photo: "/images/coach-jj.webp",
+  photoAlt: 'Joseph "JJ" Warren Jr., boxing coach at Chilliwack Jiu Jitsu',
+  photoWidth: 1080,
+  photoHeight: 1350,
+};
+
 /** Coaches with a full profile page at /coaches/<slug>. */
-export const coaches: CoachProfileData[] = [tony, gerald, mitch];
+export const coaches: CoachProfileData[] = [tony, gerald, mitch, jj];
 
 /** Everyone on the public coach list, in display order. */
 export const coachRoster: Coach[] = coaches.map((c) => ({

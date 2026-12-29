@@ -1,37 +1,42 @@
 ---
-// Home-page promo banner for CJJ's law-enforcement / first-responder offer.
-const enquireHref =
-  "mailto:info@chilliwackjiujitsu.ca?subject=First%20Responder%20Offer";
+// Home-page promo banner for CJJ's new-student offer.
+import { ZEN_PLANNER } from "../lib/links";
 ---
 
-<section class="fr-section" aria-labelledby="fr-title">
-  <div class="fr-inner wrap">
-    <div class="fr-copy">
-      <span class="fr-label">Special offer</span>
-      <h2 id="fr-title" class="fr-title">
-        Law Enforcement &amp; First Responders —
-        <span class="fr-accent">free one-month membership</span>
+<section class="offer-section" aria-labelledby="offer-title">
+  <div class="offer-inner wrap">
+    <div class="offer-copy">
+      <span class="offer-label">New student offer</span>
+      <h2 id="offer-title" class="offer-title">
+        Your first class is free.
+        <span class="offer-accent">Your first month is $50.</span>
       </h2>
-      <p class="fr-terms">
-        Our thanks for your service. Valid January 19 – December 31, 2026, for
-        law enforcement and first responders. New members only.
+      <p class="offer-terms">
+        Backed by a 30-day money-back guarantee: if you don&rsquo;t find value
+        in your first month of training, you get your money back. New members
+        only.
       </p>
     </div>
-    <div class="fr-action">
-      <a class="fr-cta" href={enquireHref}>Enquire</a>
+    <div class="offer-action">
+      <a
+        class="offer-cta"
+        href={ZEN_PLANNER.trial}
+        target="_blank"
+        rel="noopener">Book your free class</a
+      >
     </div>
   </div>
 </section>
 
 <style>
-  .fr-section {
+  .offer-section {
     background: var(--color-surface);
     border-top: 3px solid var(--color-accent);
     border-bottom: 1px solid var(--color-border);
     padding: 40px 0;
   }
 
-  .fr-inner {
+  .offer-inner {
     display: grid;
     grid-template-columns: 1fr;
     gap: 24px;
@@ -39,17 +44,17 @@ const enquireHref =
   }
 
   @media (min-width: 800px) {
-    .fr-inner {
+    .offer-inner {
       grid-template-columns: 1fr auto;
       gap: 40px;
     }
   }
 
-  .fr-copy {
+  .offer-copy {
     max-width: 68ch;
   }
 
-  .fr-label {
+  .offer-label {
     display: inline-block;
     font-family: var(--font-body);
     font-size: 13px;
@@ -60,7 +65,7 @@ const enquireHref =
     margin-bottom: 12px;
   }
 
-  .fr-title {
+  .offer-title {
     font-family: var(--font-display);
     font-size: clamp(1.6rem, 4vw, 2.3rem);
     font-weight: 600;
@@ -69,11 +74,11 @@ const enquireHref =
     margin: 0 0 12px;
   }
 
-  .fr-accent {
+  .offer-accent {
     color: var(--color-accent);
   }
 
-  .fr-terms {
+  .offer-terms {
     font-family: var(--font-body);
     font-size: 15px;
     color: var(--color-text-muted);
@@ -81,7 +86,7 @@ const enquireHref =
     margin: 0;
   }
 
-  .fr-cta {
+  .offer-cta {
     display: inline-block;
     background: var(--color-accent);
     color: var(--color-bg);
@@ -95,7 +100,7 @@ const enquireHref =
     transition: opacity 0.15s;
   }
 
-  .fr-cta:hover {
+  .offer-cta:hover {
     opacity: 0.9;
   }
 </style>

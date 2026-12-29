@@ -26,15 +26,19 @@ export const faqItems: FaqItem[] = [
   },
   {
     q: "What programs do you have?",
-    a: "Brazilian Jiu-Jitsu (gi and no-gi) for beginner and advanced adults, adult Muay Thai for ages 16+, and kids' jiu-jitsu classes for ages 5–7 and 8–14. Classes run Monday to Friday.",
+    a: "Brazilian Jiu-Jitsu (gi and no-gi) for beginner and advanced adults, adult Muay Thai for ages 16+, boxing, and kids' jiu-jitsu classes for ages 5–7 and 8–14. Classes run Monday to Friday.",
   },
   {
     q: "What gear do I need for class?",
-    a: "For your free trial, just bring comfortable gym clothes. After that: no-gi needs a rashguard (a mouthguard is recommended); gi classes need a gi with a belt after your first month (the belt is free with a one-year membership); and Muay Thai needs gloves and hand wraps.",
+    a: "For your free class, just bring comfortable gym clothes. After that: no-gi needs a rashguard (a mouthguard is recommended); gi classes need a gi with a belt after your first month (the belt is free with a one-year membership); and Muay Thai needs gloves and hand wraps.",
   },
   {
     q: "Can I try a class before committing?",
-    a: "Yes. New students get a free week of unlimited training so you can see if it fits before signing up.",
+    a: "Yes. New students get one free class so you can see if it fits before signing up.",
+  },
+  {
+    q: "Is there a new member offer?",
+    a: "Yes. Your first month is $50, and it comes with a 30-day money-back guarantee. If you don't find value in your first month of training, you get your money back.",
   },
   {
     q: "How do I sign up?",

@@ -5,25 +5,25 @@ import { ZEN_PLANNER, CONTACT } from "../lib/links";
 ---
 
 <Layout
-  title="Memberships & Free Trial — Chilliwack Jiu Jitsu, Chilliwack BC"
-  description="Start at Chilliwack Jiu Jitsu with a free week of training. Then talk to a coach about the membership that fits your goals. Book your free trial or contact us today."
+  title="Memberships & Free Class — Chilliwack Jiu Jitsu, Chilliwack BC"
+  description="Start at Chilliwack Jiu Jitsu with one free class. New members get their first month for $50, backed by a 30-day money-back guarantee. Book your class today."
 >
   <!-- Hero -->
   <section class="pricing-hero section">
     <div class="wrap">
       <span class="stripe" aria-hidden="true"></span>
-      <h1>Start with a free trial</h1>
+      <h1>Start with a free class</h1>
       <p class="pricing-lede">
         The best way to know if we&rsquo;re the right gym for you is to train
-        with us. New students get a free week of unlimited classes — no credit
-        card, no commitment.
+        with us. New students get one free class — no credit card, no
+        commitment.
       </p>
       <div class="btn-row">
         <a
           href={ZEN_PLANNER.trial}
           class="btn btn-primary"
           target="_blank"
-          rel="noopener">Book your free trial</a
+          rel="noopener">Book your free class</a
         >
       </div>
     </div>
@@ -36,10 +36,15 @@ import { ZEN_PLANNER, CONTACT } from "../lib/links";
         <span class="stripe" aria-hidden="true"></span>
         <h2 id="pricing-memberships">Memberships</h2>
         <p>
-          After your trial, we&rsquo;ll help you pick the membership that fits
-          how often you want to train — for yourself, your kids, or the whole
-          family. We keep it simple and talk you through the options in person,
-          so reach out and we&rsquo;ll find the right fit.
+          <strong>New members: your first month is $50.</strong> It comes with a 30-day
+          money-back guarantee — if you don&rsquo;t find value in your first month
+          of training, you get your money back.
+        </p>
+        <p>
+          After your free class, we&rsquo;ll help you pick the membership that
+          fits how often you want to train — for yourself, your kids, or the
+          whole family. We keep it simple and talk you through the options in
+          person, so reach out and we&rsquo;ll find the right fit.
         </p>
       </div>
       <div class="btn-row">
@@ -47,7 +52,7 @@ import { ZEN_PLANNER, CONTACT } from "../lib/links";
           href={ZEN_PLANNER.trial}
           class="btn btn-primary"
           target="_blank"
-          rel="noopener">Book a free trial</a
+          rel="noopener">Book a free class</a
         >
         <a href={CONTACT.emailHref} class="btn btn-ghost">Contact us</a>
       </div>
@@ -73,7 +78,7 @@ import { ZEN_PLANNER, CONTACT } from "../lib/links";
 
   <ClosingBand
     heading="Come train. Bring your family."
-    text="Everyone is welcome on the mats, and your first week is free."
+    text="Everyone is welcome on the mats, and your first class is free."
   />
 </Layout>
 
