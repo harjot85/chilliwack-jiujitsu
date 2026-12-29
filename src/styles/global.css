@@ -156,6 +156,7 @@
     /* Re-point the ink-context tokens so components inside inherit paper colors */
     --color-border: var(--color-paper-border);
     --color-text-muted: var(--color-text-muted-on-paper);
+    --color-accent-bright: var(--color-accent-deep);
   }
 
   .on-paper p {
@@ -188,17 +189,17 @@
     border: 1px solid transparent;
     border-radius: 0;
     transition:
-      opacity 0.15s,
+      background-color 0.15s,
       border-color 0.15s;
   }
 
   .btn-primary {
     background: var(--color-accent);
-    color: var(--color-bg);
+    color: var(--color-on-accent);
   }
 
   .btn-primary:hover {
-    opacity: 0.9;
+    background: var(--color-accent-deep);
   }
 
   .btn-ghost {

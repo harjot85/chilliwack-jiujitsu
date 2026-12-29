@@ -1,0 +1,20 @@
+---
+import Layout from "../layouts/Layout.astro";
+import PageHero from "../components/PageHero.astro";
+---
+
+<Layout
+  title="Page Not Found — Chilliwack Jiu Jitsu, Chilliwack BC"
+  description="Sorry, that page does not exist. Head back to the Chilliwack Jiu Jitsu home page to see our programs, class schedule and coaches, or book your free class."
+  noindex
+>
+  <PageHero
+    title="Page not found"
+    lede="That page has moved or never existed. Let's get you back on the mats."
+  >
+    <Fragment slot="actions">
+      <a class="btn btn-primary" href="/">Back to home</a>
+      <a class="btn btn-ghost" href="/programs">See our programs</a>
+    </Fragment>
+  </PageHero>
+</Layout>

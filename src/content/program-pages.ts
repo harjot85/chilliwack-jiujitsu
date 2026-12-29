@@ -172,7 +172,7 @@ export const programPages: Partial<Record<ProgramSlug, ProgramPage>> = {
     title:
       "Muay Thai & Kickboxing Classes in Chilliwack, BC — Chilliwack Jiu Jitsu",
     description:
-      "Muay Thai and kickboxing in Chilliwack, BC for adults 16+. The art of eight limbs — fists, elbows, knees and shins — for all levels. Gloves lent for your free class.",
+      "Muay Thai and kickboxing in Chilliwack, BC for adults 16+. The art of eight limbs — fists, elbows, knees, shins — all levels. Gloves lent for your free class.",
     h1: "Muay Thai & kickboxing in Chilliwack, BC",
     heroStripe: "gold",
     lede: "Master the art of eight limbs. Striking for adults 16 and up, at every level — the perfect complement to your grappling, or a complete workout on its own.",

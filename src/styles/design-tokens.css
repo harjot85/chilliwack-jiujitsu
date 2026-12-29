@@ -1,7 +1,8 @@
 :root {
   /* Colors — CJJ brand green (black + white + green) */
   --color-accent: #007f5f; /* green */
-  --color-accent-bright: #2c8039; /* green — hover, links on dark */
+  --color-accent-bright: #009a73; /* green — text, links, hover on dark (AA 5:1) */
+  --color-on-accent: #ffffff; /* text on green buttons (AA 4.9:1) */
   --color-accent-deep: #04724d; /* green — text/icons on paper (AA 4.97:1) */
   --color-accent-subtle: rgba(0, 127, 95, 0.12); /* green at 12% opacity */
   --color-accent-border: rgba(0, 127, 95, 0.4); /* green at 40% opacity */

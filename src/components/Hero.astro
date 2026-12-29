@@ -3,12 +3,12 @@ import { ZEN_PLANNER } from "../lib/links";
 
 const slides = [
   {
-    src: "/images/hero-bjj.jpg",
+    src: "/images/hero-bjj.webp",
     alt: "Members training Brazilian Jiu-Jitsu at Chilliwack Jiu Jitsu",
     position: "center center",
   },
   {
-    src: "/images/hero-muaythai.jpg",
+    src: "/images/hero-muaythai.webp",
     alt: "A Muay Thai session at Chilliwack Jiu Jitsu",
     position: "center center",
   },
@@ -76,7 +76,9 @@ const stats = [
       >
         <span class="w-2 h-2 shrink-0 rounded-full bg-[var(--color-accent)]"
         ></span>
-        <span class="font-body text-sm font-medium text-[var(--color-accent)]">
+        <span
+          class="font-body text-sm font-medium text-[var(--color-accent-bright)]"
+        >
           Now enrolling · GFTeam affiliate · Chilliwack, BC
         </span>
       </div>
@@ -86,7 +88,7 @@ const stats = [
         class="font-display font-bold text-[56px] sm:text-[72px] md:text-[88px] lg:text-[104px] leading-[1.02] tracking-[0.01em] text-[var(--color-text)] max-w-3xl mb-0"
       >
         Where technique beats
-        <span class="text-[var(--color-accent)]">strength.</span>
+        <span class="text-[var(--color-accent-bright)]">strength.</span>
       </h1>
 
       <!-- Subheading -->
@@ -104,7 +106,7 @@ const stats = [
           href={ZEN_PLANNER.trial}
           target="_blank"
           rel="noopener"
-          class="font-body text-base font-semibold bg-[var(--color-accent)] text-bg px-8 py-4 text-center rounded-none hover:opacity-90 transition-opacity w-full sm:w-auto"
+          class="font-body text-base font-semibold bg-[var(--color-accent)] text-[var(--color-on-accent)] px-8 py-4 text-center rounded-none hover:bg-[var(--color-accent-deep)] transition-colors w-full sm:w-auto"
         >
           Book your free class
         </a>
@@ -146,7 +148,7 @@ const stats = [
         {
           stats.map((stat) => (
             <div class="flex flex-col items-center py-6 px-1 gap-1 text-center">
-              <span class="font-display font-semibold text-4xl text-[var(--color-accent)] leading-none">
+              <span class="font-display font-semibold text-4xl text-[var(--color-accent-bright)] leading-none">
                 {stat.value}
               </span>
               <span class="font-body text-xs md:text-sm text-[var(--color-text-muted)]">
@@ -189,8 +191,8 @@ const stats = [
     background: linear-gradient(
       to top,
       color-mix(in srgb, var(--color-bg) 97%, transparent) 0%,
-      color-mix(in srgb, var(--color-bg) 75%, transparent) 35%,
-      color-mix(in srgb, var(--color-bg) 20%, transparent) 70%,
+      color-mix(in srgb, var(--color-bg) 84%, transparent) 55%,
+      color-mix(in srgb, var(--color-bg) 25%, transparent) 85%,
       color-mix(in srgb, var(--color-bg) 5%, transparent) 100%
     );
   }
@@ -203,8 +205,8 @@ const stats = [
       background: linear-gradient(
         to top,
         color-mix(in srgb, var(--color-bg) 97%, transparent) 0%,
-        color-mix(in srgb, var(--color-bg) 82%, transparent) 45%,
-        color-mix(in srgb, var(--color-bg) 60%, transparent) 80%,
+        color-mix(in srgb, var(--color-bg) 84%, transparent) 62%,
+        color-mix(in srgb, var(--color-bg) 60%, transparent) 85%,
         color-mix(in srgb, var(--color-bg) 45%, transparent) 100%
       );
     }

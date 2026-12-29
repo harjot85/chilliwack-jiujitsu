@@ -61,7 +61,7 @@ import { ZEN_PLANNER } from "../lib/links";
     font-weight: 600;
     letter-spacing: 2px;
     text-transform: uppercase;
-    color: var(--color-accent);
+    color: var(--color-accent-bright);
     margin-bottom: 12px;
   }
 
@@ -75,7 +75,7 @@ import { ZEN_PLANNER } from "../lib/links";
   }
 
   .offer-accent {
-    color: var(--color-accent);
+    color: var(--color-accent-bright);
   }
 
   .offer-terms {
@@ -89,7 +89,7 @@ import { ZEN_PLANNER } from "../lib/links";
   .offer-cta {
     display: inline-block;
     background: var(--color-accent);
-    color: var(--color-bg);
+    color: var(--color-on-accent);
     font-family: var(--font-body);
     font-size: 16px;
     font-weight: 700;
@@ -97,10 +97,10 @@ import { ZEN_PLANNER } from "../lib/links";
     border-radius: 0;
     text-decoration: none;
     white-space: nowrap;
-    transition: opacity 0.15s;
+    transition: background-color 0.15s;
   }
 
   .offer-cta:hover {
-    opacity: 0.9;
+    background: var(--color-accent-deep);
   }
 </style>

@@ -10,9 +10,12 @@ export default defineConfig({
   output: "static",
   integrations: [
     sitemap({
-      // Terms and Privacy are noindex until the owner's lawyer reviews them.
+      // Noindex pages: Terms and Privacy (until the owner's lawyer reviews
+      // them) and Private Training (coming soon).
       filter: (page) =>
-        !["/terms/", "/privacy/"].some((path) => page.endsWith(path)),
+        !["/terms/", "/privacy/", "/programs/private-training/"].some((path) =>
+          page.endsWith(path),
+        ),
     }),
   ],
   vite: {

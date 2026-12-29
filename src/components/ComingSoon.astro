@@ -45,7 +45,7 @@ const { headline, message } = Astro.props;
     font-family: var(--font-body);
     font-size: 14px;
     font-weight: 600;
-    color: var(--color-accent);
+    color: var(--color-accent-bright);
     border: 1px solid var(--color-accent);
     padding: 6px 14px;
     margin-bottom: 28px;
@@ -94,7 +94,12 @@ const { headline, message } = Astro.props;
 
   .cs-btn--primary {
     background: var(--color-accent);
-    color: var(--color-bg);
+    color: var(--color-on-accent);
+  }
+
+  .cs-btn--primary:hover {
+    background: var(--color-accent-deep);
+    opacity: 1;
   }
 
   .cs-btn--ghost {

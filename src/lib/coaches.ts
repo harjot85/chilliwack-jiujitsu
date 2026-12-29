@@ -81,10 +81,10 @@ const tony: CoachProfileData = {
   bio: "Tony started Brazilian Jiu-Jitsu at 40, looking to lose weight and ease years of back pain — and was hooked within a month. Since then he has trained with top practitioners across South Africa, the United States, Europe and Canada. He coaches beginners and experienced students alike, focused on steady, sustainable progress in a supportive, pressure-free environment.",
   credentials: [],
   record: [],
-  photo: "/images/coach-tony.jpg",
+  photo: "/images/coach-tony.webp",
   photoAlt: "Tony Medd, Brazilian Jiu-Jitsu coach at Chilliwack Jiu Jitsu",
-  photoWidth: 1600,
-  photoHeight: 1808,
+  photoWidth: 900,
+  photoHeight: 1017,
 };
 
 const gerald: CoachProfileData = {
@@ -94,10 +94,10 @@ const gerald: CoachProfileData = {
   bio: "Gerald found Brazilian Jiu-Jitsu in the Philippines nearly ten years ago, competed and medaled locally, and co-founded an academy for kids and younger students. After moving to Canada, BJJ gave him friendship and a real sense of belonging. For Gerald, jiu-jitsu is far more than self-defense — it is a way to build confidence, discipline and community.",
   credentials: [],
   record: [],
-  photo: "/images/coach-gerald.jpg",
+  photo: "/images/coach-gerald.webp",
   photoAlt: "Gerald Uy, Brazilian Jiu-Jitsu coach at Chilliwack Jiu Jitsu",
-  photoWidth: 2002,
-  photoHeight: 2002,
+  photoWidth: 900,
+  photoHeight: 900,
 };
 
 const mitch: CoachProfileData = {
@@ -107,10 +107,10 @@ const mitch: CoachProfileData = {
   bio: 'Mitch came up through charity boxing events before moving into Muay Thai, where he built a 2–1 amateur record training under Jason "Iron Man" Fenton. He coaches striking for every level, with an emphasis on technique, discipline and character.',
   credentials: [],
   record: [],
-  photo: "/images/coach-mitch.jpg",
+  photo: "/images/coach-mitch.webp",
   photoAlt: "Mitch D'Odorico, Muay Thai coach at Chilliwack Jiu Jitsu",
-  photoWidth: 1286,
-  photoHeight: 1286,
+  photoWidth: 900,
+  photoHeight: 900,
 };
 
 const jj: CoachProfileData = {

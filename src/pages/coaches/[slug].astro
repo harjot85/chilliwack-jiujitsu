@@ -13,11 +13,14 @@ export function getStaticPaths() {
 }
 
 const { coach } = Astro.props;
+
+// First ~157 characters of the bio, cut at a word rather than mid-word.
+const description = `${coach.bio.slice(0, 157).replace(/[\s,;:.—-]+\S*$/, "")}…`;
 ---
 
 <Layout
   title={`${coach.displayName} — ${coach.role} at Chilliwack Jiu Jitsu`}
-  description={coach.bio.slice(0, 157)}
+  description={description}
 >
   <PageHero
     title={`Meet ${coach.displayName}`}
@@ -150,7 +153,7 @@ const { coach } = Astro.props;
     font-family: var(--font-body);
     font-size: 15px;
     font-weight: 600;
-    color: var(--color-accent);
+    color: var(--color-accent-bright);
   }
 
   .moment-title {

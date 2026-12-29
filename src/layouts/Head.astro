@@ -16,11 +16,11 @@ const {
   title,
   description,
   canonicalURL,
-  ogImage,
+  ogImage = "/images/og-share.jpg",
   noindex = false,
 } = Astro.props;
 
-const ogImageAbsolute = ogImage ? new URL(ogImage, Astro.site).href : undefined;
+const ogImageAbsolute = new URL(ogImage, Astro.site).href;
 
 const localBusinessSchema = {
   "@context": "https://schema.org",
@@ -58,13 +58,13 @@ const localBusinessSchema = {
 <meta property="og:url" content={canonicalURL} />
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
-{ogImageAbsolute && <meta property="og:image" content={ogImageAbsolute} />}
+<meta property="og:image" content={ogImageAbsolute} />
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content={title} />
 <meta name="twitter:description" content={description} />
-{ogImageAbsolute && <meta name="twitter:image" content={ogImageAbsolute} />}
+<meta name="twitter:image" content={ogImageAbsolute} />
 
 <!-- Favicons -->
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32" />

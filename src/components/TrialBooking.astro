@@ -125,7 +125,7 @@ import { ZEN_PLANNER, CONTACT } from "../lib/links";
     width: 100%;
     box-sizing: border-box;
     background: var(--color-accent);
-    color: var(--color-bg);
+    color: var(--color-on-accent);
     font-family: var(--font-body);
     font-size: 18px;
     font-weight: 600;
@@ -134,11 +134,11 @@ import { ZEN_PLANNER, CONTACT } from "../lib/links";
     text-align: center;
     text-decoration: none;
     line-height: 1.2;
-    transition: opacity 0.15s;
+    transition: background-color 0.15s;
   }
 
   .trial-cta:hover {
-    opacity: 0.9;
+    background: var(--color-accent-deep);
   }
 
   .trial-contact {
