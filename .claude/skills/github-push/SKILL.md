@@ -38,7 +38,7 @@ Examples:
 7. Confirm Netlify deploy triggered at
    https://app.netlify.com (Deploys tab for this site)
 8. Wait for deploy to complete (~30 seconds)
-9. Verify live site at https://zenmartialarts.ca
+9. Verify live site at https://chilliwackjiujitsu.netlify.app
 10. Report: commit hash, deploy status, live URL
 
 ### Never push if
