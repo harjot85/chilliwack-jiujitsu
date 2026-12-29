@@ -58,7 +58,7 @@ Source of truth is `src/styles/design-tokens.css` — edit tokens, not hardcoded
 
 - Font display: Oswald (self-hosted via Fontsource)
 - Font body/UI: Work Sans (self-hosted via Fontsource)
-- Brand accent (green): #007f5f; hover/bright: #2c8039; on-paper/deep: #04724d
+- Brand accent (green): #007f5f; text/hover on dark: #009a73; text on green: #ffffff; on-paper/deep: #04724d
 - Background dark (ink): #0a0a0a
 - Text light (cream): #f4f1ea
 - Buttons: zero border-radius (sharp corners always)
@@ -68,6 +68,16 @@ Source of truth is `src/styles/design-tokens.css` — edit tokens, not hardcoded
 
 Run: `npm run astro check && npm run build`
 Fix any TypeScript or build errors before considering the task done.
+
+## Work Log
+
+Keep `D:\Projects\ZenMMA\chilliwack-work-log.md` up to date. It lives outside
+this repo on purpose — never commit it.
+
+- After finishing work the owner would care about, add a row at the top of
+  "Work done": date, what we did, why. Skip internal chores.
+- Write for the owner: plain English, no code terms, no secrets.
+- Keep "Waiting on owner" current: add open questions, remove answered ones.
 
 ## Deployment
 
