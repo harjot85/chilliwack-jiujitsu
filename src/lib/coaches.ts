@@ -127,7 +127,7 @@ const jj: CoachProfileData = {
 };
 
 /** Coaches with a full profile page at /coaches/<slug>. */
-export const coaches: CoachProfileData[] = [tony, gerald, mitch, jj];
+export const coaches: CoachProfileData[] = [jj, tony, gerald, mitch];
 
 /** Everyone on the public coach list, in display order. */
 export const coachRoster: Coach[] = coaches.map((c) => ({
