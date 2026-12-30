@@ -1,16 +1,38 @@
 ---
 import { ZEN_PLANNER } from "../lib/links";
 
-const slides = [
+interface Slide {
+  src: string;
+  alt: string;
+  position: string;
+  width: number;
+  height: number;
+  /** Landscape version for wide screens, when `src` is a portrait photo. */
+  wideSrc?: string;
+}
+
+const slides: Slide[] = [
   {
     src: "/images/hero-bjj.webp",
     alt: "Members training Brazilian Jiu-Jitsu at Chilliwack Jiu Jitsu",
     position: "center center",
+    width: 1920,
+    height: 2094,
+  },
+  {
+    src: "/images/hero-jj.webp",
+    wideSrc: "/images/hero-jj-wide.webp",
+    alt: 'Boxing coach Joseph "JJ" Warren Jr. shadowboxing',
+    position: "32% top",
+    width: 1080,
+    height: 1350,
   },
   {
     src: "/images/hero-muaythai.webp",
     alt: "A Muay Thai session at Chilliwack Jiu Jitsu",
     position: "center center",
+    width: 1600,
+    height: 1236,
   },
 ];
 
@@ -34,21 +56,26 @@ const stats = [
   >
     {
       slides.map((slide, i) => (
-        <img
-          src={slide.src}
-          alt={slide.alt}
-          width="1920"
-          height="980"
-          loading={i === 0 ? "eager" : "lazy"}
-          fetchpriority={i === 0 ? "high" : "auto"}
-          data-slide
-          aria-hidden={i === 0 ? "false" : "true"}
-          class:list={[
-            "absolute inset-0 w-full h-full object-cover transition-opacity duration-700 ease-out",
-            i === 0 ? "opacity-100" : "opacity-0",
-          ]}
-          style={`object-position: ${slide.position}`}
-        />
+        <picture>
+          {slide.wideSrc && (
+            <source media="(min-aspect-ratio: 1/1)" srcset={slide.wideSrc} />
+          )}
+          <img
+            src={slide.src}
+            alt={slide.alt}
+            width={slide.width}
+            height={slide.height}
+            loading={i === 0 ? "eager" : "lazy"}
+            fetchpriority={i === 0 ? "high" : "auto"}
+            data-slide
+            aria-hidden={i === 0 ? "false" : "true"}
+            class:list={[
+              "absolute inset-0 w-full h-full object-cover transition-opacity duration-700 ease-out",
+              i === 0 ? "opacity-100" : "opacity-0",
+            ]}
+            style={`object-position: ${slide.position}`}
+          />
+        </picture>
       ))
     }
   </div>
